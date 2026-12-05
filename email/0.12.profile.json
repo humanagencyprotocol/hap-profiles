@@ -3,7 +3,7 @@
   "name": "Email",
   "version": "0.12",
   "description": "Email authority — governs sending, drafting, and reading email via Gmail",
-  "whatsNew": "The daily send limit is now required (default 20), so a mandate always caps sending. Mandates under 0.11 keep working until they end.",
+  "whatsNew": "The daily send limit is now required (default 20), so a mandate always caps sending. Older mandates keep working if they set a send limit; those without one can no longer send.",
   "boundsSchema": {
     "actionTypes": [
       "delete",
