@@ -119,6 +119,7 @@ Governs calendar access: reading, drafting, and booking events.
 | Bound | Type | Purpose |
 |-------|------|---------|
 | `booking_daily_max` | cumulative | Daily new bookings |
+| `delete_daily_max` | cumulative | Daily event deletes (from 0.7) |
 | `booking_duration_max` | per-event | Max event duration (minutes) |
 | `lookahead_days_max` | per-event | Max days into the future |
 
@@ -145,6 +146,7 @@ Governs posting public content to social media, blogs, and other platforms.
 | `post_daily_max` | cumulative | Daily post limit |
 | `post_weekly_max` | cumulative | Weekly post limit, the last 7 days (from 0.9) |
 | `post_monthly_max` | cumulative | Monthly post limit |
+| `delete_daily_max` | cumulative | Daily post deletes (from 0.10) |
 
 | Context | Type | Purpose |
 |---------|------|---------|
