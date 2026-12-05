@@ -74,7 +74,7 @@ Governs sending, drafting, and reading email via Gmail.
 | Bound | Type | Purpose |
 |-------|------|---------|
 | `recipient_max` | per-email | Maximum recipients |
-| `send_daily_max` | cumulative | Daily send/draft limit |
+| `send_daily_max` | cumulative | Daily send/draft limit (required, default 20, from 0.12) |
 | `send_weekly_max` | cumulative | Weekly send/draft limit, the last 7 days (from 0.11) |
 | `read_max_age_days` | per-query | Max email age for search |
 | `read_daily_max` | cumulative | Daily read limit |
