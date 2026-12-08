@@ -222,6 +222,18 @@ Before a mandate is signed, every profile requires the same four things: the bou
 
 ---
 
+## Every Action Type Needs a Limit
+
+Each action type in `actionTypes` must be limited by at least one of these:
+
+- a cumulative bound whose `appliesTo` lists it;
+- a per-transaction bound whose `requiredFor` lists it;
+- an on/off switch (enum bound) named `<actionType>_…` or listing it in `appliesTo`, which the connector's manifest declares on its tool.
+
+If nothing limits an action type, the Authority Server refuses every ticket for it and the gateway refuses the call. A per-transaction bound without `requiredFor` does not count: a call without the value would pass unchecked. The gateway also needs the mandate to set the bound, so mark at least one such bound `required`.
+
+---
+
 ## Community Profiles
 
 Anyone can write a profile and propose it to this repository. Published profiles are immutable and versioned; whether to trust one is decided locally.
